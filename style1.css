@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f8fbf9;
+  color: #263b36;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.8;
+}
+
+a {
+  color: #17675b;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #9c5a10;
+}
+
+.container {
+  width: 91%;
+  max-width: 1220px;
+  margin: auto;
+}
+
+.site-header {
+  background-color: #164b43;
+  border-bottom: 1px solid #37766a;
+}
+
+.header-inner {
+  padding: 10px 0;
+}
+
+.brand img {
+  width: 150px;
+  display: block;
+}
+
+.nav-list {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-list a {
+  color: #f1f9f6;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+  color: #f6cf75;
+}
+
+.hero {
+  padding: 42px 0 65px;
+}
+
+.hero-card {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+.hero-copy {
+  width: 56%;
+}
+
+.hero-image {
+  width: 44%;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 290px;
+  display: block;
+  object-fit: cover;
+  border: 5px solid yellow;
+  border-radius: 15px;
+}
+
+.eyebrow {
+  display: inline-block;
+  padding: 8px 14px;
+  background-color: #e1f0e9;
+  color: #185c50;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+h1, h2, h3 {
+  font-family: Arial, "Segoe UI", sans-serif;
+}
+
+h1 {
+  font-size: 42px;
+  line-height: 1.3;
+  margin: 22px 0;
+}
+
+.hero h1 a {
+  color: #164b43;
+}
+
+.hero p {
+  color: #49615b;
+  text-align: justify;
+}
+
+.read-link {
+  display: inline-block;
+  background-color: #176b5b;
+  color: white;
+  padding: 8px 25px;
+  border-radius: 25px;
+}
+
+.read-link:hover {
+  background-color: #104f43;
+  color: white;
+}
+
+.related h2 {
+  font-size: 24px;
+}
+
+.feature-row {
+  display: flex;
+  gap: 24px;
+  padding-bottom: 45px;
+}
+
+.feature {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #cbded5;
+  border-radius: 8px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.feature img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.feature-copy {
+  padding: 15px;
+}
+
+.feature span {
+  color: #945b13;
+  font-size: 13px;
+}
+
+.feature h3 {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+.feature p {
+  color: #49615b;
+  font-size: 14px;
+}
+
+.site-footer {
+  background-color: #164b43;
+  text-align: center;
+  padding: 20px 0;
+  color: #edf8f2;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 790px) {
+  .hero-image {
+    width: 58%;
+  }
+}
